@@ -1,0 +1,27 @@
+body {
+    font-family: Arial;
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.3s;
+}
+:root {
+    --bg: #ffffff;
+    --text: #000;
+}
+.dark {
+    --bg: #121212;
+    --text: #ffffff;
+}
+.container {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+}
+textarea {
+    width: 100%;
+    height: 80px;
+}
+.feedback {
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+}
